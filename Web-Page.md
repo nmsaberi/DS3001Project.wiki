@@ -31,3 +31,4 @@ A function was created to identify the present cost of parking at a specific str
 Code: https://github.com/nmsaberi/DS3001Project/blob/master/Cost%20Function.ipynb
 ## Interactive Map
 
+Tableau File: https://github.com/nmsaberi/DS3001Project/blob/master/LA_Traffic(New).twb
