@@ -1,4 +1,5 @@
-# Parking in LA
+# Cost Analysis of Parking in LA
+### Neema Saberi, Jake Steinberg, Ilana Zeldin, Guy Katz
 ## Problem
 Have you ever been driving around LA without quarters in your car, but needed a place to park? Neither have we. However, we want to create a webpage that will show you where in LA you should park with the lowest probability of getting ticketed for every hour of the day.
 
