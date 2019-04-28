@@ -18,6 +18,7 @@ The top 20 most ticketed addresses were counted for 2016 to 2018. Electric avenu
 
 ![](https://user-images.githubusercontent.com/49288927/56867017-4129df80-69ae-11e9-97c9-e44139e9d860.png)
 
-## Regression
-
+## Cost Function
+A function was created to identify the present cost of parking at a specific street in LA, based on two times (The Code in Listed in the Master Branch). If the street name is not recognizable or not in the database, the function suggests searching a nearby street.
+![](https://user-images.githubusercontent.com/49288927/56867439-3de52280-69b3-11e9-82c5-a1cd3518d134.png)
 ## Interactive Map
