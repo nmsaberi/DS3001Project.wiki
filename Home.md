@@ -1,0 +1,12 @@
+# Parking in LA
+## Problem
+Have you ever been driving around LA without quarters in your car, but needed a place to park? Neither have we. However, we want to create a webpage that will show you where in LA you should park with the lowest probability of getting ticketed for every hour of the day.
+
+We want to analyze the ‘cost’ of parking illegally over any given time interval in any location in LA. Furthermore, we would like to find the probability of getting a ticket over any given time interval for any location in LA.
+
+Dataset: https://www.kaggle.com/cityofLA/los-angeles-parking-citations
+## Data Cleaning
+We chose to include data from 2016, 2017, and 2018 in order to make sure we had data for 3 complete years and to ensure the data was not too skewed seasonally. However, we had to apply the Google API to each data point to convert the address to a longitude & latitude coordinate. With close to 3 million data points at .367 seconds per data point, this would have taken around 300 hours to run. Therefore, we chose 10,000 random occurrences from the three years to create a manageable data sample.
+Furthermore, we also deleted rows from the original dataset that had missing values for the issue time, location, and violation description. These columns represent the data we used to create our heat map, and we did not want to guess their missing values, especially since we already had an abundance of data. Thus, if any of these columns had missing values, they were deleted.
+## Insight and Takeaways
+The average number of tickets from 2016 to 2018 were graphed by month. March has the highest average tickets per month with almost 100 thousand tickets. October had the lowest average with close to 70 thousand tickets. There is no correlation between season and average tickets per month, most likely due to the fact the Los Angeles weather stays relatively constant. 
