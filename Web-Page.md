@@ -11,6 +11,12 @@ We chose to include data from 2016, 2017, and 2018 in order to make sure we had 
 Furthermore, we also deleted rows from the original dataset that had missing values for the issue time, location, and violation description. These columns represent the data we used to create our heat map, and we did not want to guess their missing values, especially since we already had an abundance of data. Thus, if any of these columns had missing values, they were deleted.
 ## Insight and Takeaways
 The average number of tickets from 2016 to 2018 were graphed by month. March has the highest average tickets per month with almost 100 thousand tickets. October had the lowest average with close to 70 thousand tickets. There is no correlation between season and average tickets per month, most likely due to the fact the Los Angeles weather stays relatively constant. 
+
 ![](https://user-images.githubusercontent.com/49288927/56866951-8f8aae80-69ad-11e9-8824-ebf0e0ee9c2b.png)
+
 The top 20 most ticketed addresses were counted for 2016 to 2018. Electric avenue was the most ticketed street by over 3000 tickets. This is a commercial area near Venice Beach with many restaurants, bars, and coffee shops. Because of the high traffic in this area the street most likely gets packed with cars and many people illegally park. 
+
 ![](https://user-images.githubusercontent.com/49288927/56867017-4129df80-69ae-11e9-97c9-e44139e9d860.png)
+
+## Regression
+## Interactive Map
