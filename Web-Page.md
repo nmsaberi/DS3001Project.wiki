@@ -22,7 +22,7 @@ The top 20 most ticketed addresses were counted for 2016 to 2018. Electric avenu
 
 The average number of tickets per hour from 2016-2018 is very important. This graph shows the top times where people are getting parking tickets. 8 AM has the most tickets per day, this is most likely because people arrive to work around 8 AM, so parking spots are at a premium so many people illegally park. This is similar for noon, because many people leave and come back for lunch so it is a very similar process. 10 AM also has many tickets per day, this is most likely because many of the technology companies with a younger population of employees have now started to come into work at 10 AM. The times from 1-7 AM and 8-12 PM had virtually no tickets per day. This is because in many parts of the city there are no longer parking meters needed and there are fewer people at work and in the city.
 
-
+![](https://user-images.githubusercontent.com/49288927/56869426-92e26200-69ce-11e9-84ab-bd5420a16f13.png)
 
 ## Cost Function
 A function was created to identify the present cost of parking at a specific street in LA, based on two times (The Code in Listed in the Master Branch). If the street name is not recognizable or not in the database, the function suggests searching a nearby street.
@@ -30,3 +30,4 @@ A function was created to identify the present cost of parking at a specific str
 
 Code: https://github.com/nmsaberi/DS3001Project/blob/master/Cost%20Function.ipynb
 ## Interactive Map
+
