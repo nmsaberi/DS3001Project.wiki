@@ -26,9 +26,21 @@ The average number of tickets per hour from 2016-2018 is very important. This gr
 
 ## Cost Function
 A function was created to identify the present cost of parking at a specific street in LA, based on two times (The Code in Listed in the Master Branch). If the street name is not recognizable or not in the database, the function suggests searching a nearby street.
+
 ![](https://user-images.githubusercontent.com/49288927/56867439-3de52280-69b3-11e9-82c5-a1cd3518d134.png)
 
 Code: https://github.com/nmsaberi/DS3001Project/blob/master/Cost%20Function.ipynb
 ## Interactive Map
+An interactive map was created using Tableau. The map allows users to view the general parking violation area map of LA for every day of the week, 24 hours a day sorted by fine amount. 
+
+![](https://user-images.githubusercontent.com/49288927/56874176-3733cb00-6a06-11e9-9df4-be359768498f.png)
+
+The map allows users to scroll over individual incidents to see specific ticket information. 
+
+![](https://user-images.githubusercontent.com/49288927/56874178-3e5ad900-6a06-11e9-9a5a-26e8752bcf1f.png)
+
+Users can also filter the tickets on the interactive map by specific time and day, allowing users to identify specific locations to avoid at a certain time and day. 
+
+![](https://user-images.githubusercontent.com/49288927/56874188-49ae0480-6a06-11e9-8b2f-d486b31809c3.png)
 
 Tableau File: https://github.com/nmsaberi/DS3001Project/blob/master/LA_Traffic(New).twb
